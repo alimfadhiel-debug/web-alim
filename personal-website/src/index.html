@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fadhiel Muhammad Alim | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.profile-img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    margin-bottom:20px;
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav{
+    background:#1e40af;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#facc15;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.stat{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-radius:15px;
+}
+
+.stat h1{
+    font-size:40px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:#eff6ff;
+    padding:15px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.project{
+    background:#f8fafc;
+    padding:20px;
+    margin-bottom:15px;
+    border-left:5px solid #2563eb;
+    border-radius:10px;
+}
+
+.achievement{
+    background:#fff7ed;
+    padding:15px;
+    margin-bottom:10px;
+    border-left:5px solid orange;
+    border-radius:10px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="image/foto gantang.jpeg" class="profile-img" alt="Foto Profil">
+
+<h1>Fadhiel Muhammad Alim</h1>
+
+<p>
+Electrical Engineering Student<br>
+IoT Developer • Embedded Systems • Research Enthusiast
+</p>
+
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="stats">
+
+<div class="stat">
+<h1>13+</h1>
+<p>Awards</p>
+</div>
+
+<div class="stat">
+<h1>4</h1>
+<p>Major Projects</p>
+</div>
+
+<div class="stat">
+<h1>4</h1>
+<p>International Gold Medals</p>
+</div>
+
+<div class="stat">
+<h1>UB</h1>
+<p>Electrical Engineering</p>
+</div>
+
+</div>
+
+<section class="card" id="about">
+
+<h2>About Me</h2>
+
+<p>
+Electrical Engineering student at Universitas Brawijaya with strong interests in Internet of Things (IoT), Embedded Systems, Artificial Intelligence, and Healthcare Technology.
+Experienced in developing real-time monitoring systems using microcontrollers, sensors, and cloud platforms.
+Passionate about research and innovation to create impactful technological solutions.
+</p>
+
+</section>
+
+<section class="card" id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">ESP32 Development</div>
+<div class="skill">Arduino Programming</div>
+<div class="skill">Embedded Systems (C/C++)</div>
+<div class="skill">Internet of Things (IoT)</div>
+<div class="skill">Firebase Integration</div>
+<div class="skill">Sensor & Electronics Integration</div>
+<div class="skill">PCB Design</div>
+<div class="skill">Autodesk Fusion 360</div>
+
+</div>
+
+</section>
+
+<section class="card" id="projects">
+
+<h2>Featured Projects</h2>
+
+<div class="project">
+<h3>🧠 EPIWATCH</h3>
+<p>Wearable IoT system for early detection and monitoring of epileptic seizures using Fuzzy Logic classification.</p>
+</div>
+
+<div class="project">
+<h3>💉 Smart Infusion Monitoring</h3>
+<p>Monitoring infusion fluid using Load Cell and ESP8266 to prevent run-out conditions.</p>
+</div>
+
+<div class="project">
+<h3>🔥 Smart Fire Alert System</h3>
+<p>Arduino-based fire detection system for early warning and rapid response.</p>
+</div>
+
+<div class="project">
+<h3>🚨 Smart Anti Theft Alarm</h3>
+<p>PIR sensor and solar-powered security alarm system.</p>
+</div>
+
+</section>
+
+<section class="card" id="achievements">
+
+<h2>Achievements</h2>
+
+<div class="achievement">🏆 Gold Medal – AISEEF 2023</div>
+<div class="achievement">🏆 Gold Medal – IIASPO 2022</div>
+<div class="achievement">🏆 Gold Medal – IICYMS 2023</div>
+<div class="achievement">🏆 Gold Award – MIIYO 2022</div>
+<div class="achievement">🥇 IARC Special Award</div>
+<div class="achievement">🥇 Macedonia Special Award</div>
+<div class="achievement">🥇 Honorable Mention IRCYS</div>
+<div class="achievement">🏆 Best Video Award MIIYO</div>
+<div class="achievement">🏆 Best Presentation Award MIIYO</div>
+<div class="achievement">🥇 1st Place BMEC Universitas Airlangga</div>
+<div class="achievement">🥉 3rd Place STEM Young Researcher Awards IPB</div>
+<div class="achievement">🥉 3rd Place National Line Follower Competition</div>
+<div class="achievement">🏆 Best Design Mikro Jember Line Tracer</div>
+
+<a href="sertifikat/PRESTASI.pdf" target="_blank" class="button">
+📄 View Full Achievement Portfolio
+</a>
+
+</section>
+
+<section class="card" id="contact">
+
+<h2>Contact</h2>
+
+<p>📧 alim.fadhiel@gmail.com</p>
+<br>
+
+<p>📱 082133712482</p>
+<br>
+
+<p>💼 linkedin.com/in/fadhiel-muhammad-alim-664b5318</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<h3>Fadhiel Muhammad Alim</h3>
+<p>Electrical Engineering Student | Universitas Brawijaya</p>
+
+</footer>
+
+</body>
+</html>
